@@ -1,1 +1,2 @@
-Welcome to the group2_android wiki!
+부장님 전화번호
+010-5124-6355
